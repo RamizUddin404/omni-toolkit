@@ -1,0 +1,4 @@
+#!/bin/bash
+cd '/data/data/com.termux/files/home/.omni_toolkit/tools/dnsrecon'
+source '/data/data/com.termux/files/home/.omni_toolkit/venv/bin/activate' 2>/dev/null
+python3 '/data/data/com.termux/files/home/.omni_toolkit/tools/dnsrecon/tests/test_dnsrecon.py' "$@"
